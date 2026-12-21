@@ -16,3 +16,10 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 .project-detail-note{font-size:10px;color:var(--muted);padding-top:4px}
+
+/* Small refinements for the reduced, selected-project portfolio. */
+.project-links{flex-wrap:wrap;row-gap:10px}
+.contact-actions{flex-wrap:wrap}
+@media(max-width:700px){.contact-actions{align-items:flex-start;flex-direction:column;gap:18px}.contact-github{overflow-wrap:anywhere}.project-links{gap:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+.hero-role{font-size:12px;font-weight:700;letter-spacing:.15px;color:var(--accent);margin:-10px 0 18px}.hero-role span{padding:0 5px;color:var(--muted)}
